@@ -1,0 +1,6 @@
+# Entorno local
+.env
+
+# Python cache
+__pycache__/
+*.pyc
